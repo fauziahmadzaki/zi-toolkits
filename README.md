@@ -17,9 +17,9 @@ Daripada mencari satu per satu di Google, semua saya satukan di satu tempat agar
 
 🛠️ Teknologi yang Digunakan
 
-Next.js 14 (App Router)
+Next.js 16 (App Router)
 
-React
+React 19
 
 Tailwind CSS
 
