@@ -1,65 +1,52 @@
-import Image from "next/image";
+import { CardBody } from "@/components/Card";
+import { LinkCard } from "@/components/LinkCard";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <CardBody className="space-y-5">
+      <div>
+        <h1 className="text-2xl font-bold w-fit">Selamat Datang 👋👋</h1>
+        <p className="block md:w-1/2 text-base font-normal text-justify">
+          Website ini berisi kumpulan berbagai{" "}
+          <strong>alat bantu (tools)</strong> yang sering saya gunakan untuk
+          mempermudah pekerjaan sehari-hari — mulai dari konversi sistem
+          bilangan, generator hash, hingga kalkulator jaringan. Daripada harus
+          mencari satu per satu di Google, semua saya satukan di sini agar lebih
+          cepat dan praktis digunakan.
+        </p>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-5 place-items-center">
+        <LinkCard title="Kalkulator Sistem Bilangan" href="/sistem-bilangan">
+          Ubah angka antar sistem bilangan seperti biner, desimal, oktal, dan
+          heksadesimal dengan mudah. Cocok untuk pelajar atau programmer yang
+          sering bekerja dengan logika digital.
+        </LinkCard>
+
+        <LinkCard title="Hash Generator" href="/hash-generator">
+          Hasilkan nilai hash dari teks atau kata sandi menggunakan algoritma
+          populer seperti MD5, SHA1, dan SHA256 — langsung dari browser kamu.
+        </LinkCard>
+
+        <LinkCard title="Kalkulator IP Address" href="/kalkulator-ip-address">
+          Hitung subnet mask, network address, dan rentang IP secara otomatis.
+          Sangat berguna untuk admin jaringan atau yang sedang belajar jaringan
+          komputer.
+        </LinkCard>
+
+        <LinkCard title="QR Code Generator" href="/qr-code-generator">
+          Buat QR Code dari teks atau tautan apa pun secara instan dan unduh
+          hasilnya dalam format gambar. Praktis untuk kebutuhan promosi atau
+          berbagi link cepat.
+        </LinkCard>
+
+        <LinkCard title="Naming Case Generator" href="/naming-case-converter">
+          Membuatkan gaya penulisan teks secara instan — misalnya untuk{" "}
+          <em>camelCase</em> ke <em>snake_case</em>, <em>PascalCase</em>,{" "}
+          <em>kebab-case</em>, dan lainnya. Sangat membantu untuk developer agar
+          penamaan variabel tetap konsisten.
+        </LinkCard>
+      </div>
+    </CardBody>
   );
 }
